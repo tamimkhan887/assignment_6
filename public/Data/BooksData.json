@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "bookName": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "image": "../bannerBook.png",
+    "review": "Alicia Berenson’s life appears perfect: she’s a famous painter married to a well-known fashion photographer. But one evening, her husband returns home late, and Alicia shoots him five times in the face—and never speaks another word. The story unfolds through the eyes of Theo Faber, a criminal psychotherapist determined to uncover the truth behind Alicia’s silence. As he digs deeper into her past, what emerges is a complex and layered narrative that slowly unravels secrets hidden beneath the surface. The novel expertly blends suspense with psychological depth, and the unreliable narrator technique keeps readers questioning every assumption.",
+    "totalPages": 336,
+    "rating": 4.5,
+    "category": "Fiction",
+    "tags": ["Suspense", "Psychological", "Thriller"],
+    "publisher": "Celadon Books",
+    "yearOfPublishing": 2019
+  },
+  {
+    "id": 2,
+    "bookName": "Educated",
+    "author": "Tara Westover",
+    "image": "../CartBooks/book1.png",
+    "review": "Educated is the powerful memoir of Tara Westover, who was born to survivalist parents in the mountains of Idaho. Raised in an environment where public education and modern medicine were shunned, Tara had no birth certificate and didn’t set foot in a classroom until age seventeen. Despite facing physical danger, family trauma, and psychological challenges, she pursued an education that ultimately transformed her life. Westover recounts her journey from isolation to Cambridge University with emotional clarity and intellectual reflection.",
+    "totalPages": 352,
+    "rating": 4.7,
+    "category": "Memoir",
+    "tags": ["Inspiration", "Autobiography", "Education"],
+    "publisher": "Random House",
+    "yearOfPublishing": 2018
+  },
+  {
+    "id": 3,
+    "bookName": "Atomic Habits",
+    "author": "James Clear",
+    "image": "../CartBooks/book2.png",
+    "review": "Atomic Habits by James Clear is a highly practical and motivational book that breaks down the science of habit formation into actionable insights. At its core, the book argues that tiny changes, if consistently made, can yield remarkable results over time. Clear introduces a four-step framework—cue, craving, response, and reward—to help readers understand how habits form and how they can be changed. What makes the book so impactful is its emphasis on identity-based habits, encouraging readers to focus not just on goals, but on becoming the type of person who achieves them. With real-life examples and clear, digestible language.",
+    "totalPages": 320,
+    "rating": 4.8,
+    "category": "Self-help",
+    "tags": ["Productivity", "Behavioral Science", "Success"],
+    "publisher": "Avery",
+    "yearOfPublishing": 2018
+  },
+  {
+    "id": 4,
+    "bookName": "Dune",
+    "author": "Frank Herbert",
+    "image": "../CartBooks/book3.png",
+    "review": "Dune by Frank Herbert is a landmark of science fiction literature, combining an epic storyline with philosophical depth. Set on the desert planet of Arrakis, the novel follows Paul Atreides, a young noble thrust into a web of political intrigue, betrayal, and prophecy. The story explores themes of ecology, religion, power, and destiny, weaving them into a rich tapestry of world-building that is both imaginative and intellectually stimulating. Herbert's narrative is dense and layered, filled with complex characters and a universe with its own history, customs, and moral ambiguity.",
+    "totalPages": 688,
+    "rating": 4.6,
+    "category": "Science Fiction",
+    "tags": ["Classic", "Epic", "Adventure"],
+    "publisher": "Chilton Books",
+    "yearOfPublishing": 1965
+  },
+  {
+    "id": 5,
+    "bookName": "The Midnight Library",
+    "author": "Matt Haig",
+    "image": "../CartBooks/book4.png",
+    "review": "The Midnight Library by Matt Haig is a heartwarming and introspective novel that explores the infinite possibilities of life through the lens of regret and redemption. The story follows Nora Seed, a woman caught in a dark moment of despair who finds herself in a mysterious library between life and death. Each book in this library offers her a glimpse into a life she could have lived if she had made different choices. Through these alternate realities, Nora discovers how small decisions can lead to vastly different outcomes, and ultimately begins to understand the value of her own life.",
+    "totalPages": 304,
+    "rating": 4.4,
+    "category": "Fiction",
+    "tags": ["Fantasy", "Life", "Philosophy"],
+    "publisher": "Canongate Books",
+    "yearOfPublishing": 2020
+  },
+  {
+    "id": 6,
+    "bookName": "Becoming",
+    "author": "Michelle Obama",
+    "image": "../CartBooks/book5.png",
+    "review": "Becoming by Michelle Obama is a deeply personal, inspiring, and eloquently written memoir that offers an intimate glimpse into the life of the former First Lady of the United States. Tracing her journey from the South Side of Chicago to the White House, Obama reflects on the experiences that shaped her identity—her childhood, education, career, motherhood, and public service. She writes with warmth, honesty, and insight, candidly sharing her triumphs and struggles as a woman, mother, and leader in the public eye. More than just a political memoir, Becoming is a narrative of self-discovery and empowerment.",
+    "totalPages": 448,
+    "rating": 4.9,
+    "category": "Biography",
+    "tags": ["Inspiration", "Leadership", "Empowerment"],
+    "publisher": "Crown Publishing Group",
+    "yearOfPublishing": 2018
+  }
+]
